@@ -1,7 +1,7 @@
 <!-- level 1 : intro and about me -->
 # Hi I am Jamaalullah!
 
-I am a third year mechanical engineering at the University of Auckand. This is a portfolio that which showcases the projects I have completed. I have a keen interest in mechanical design, analysis and manufacturing processes.
+I am a third year mechanical engineering at the University of Auckland. This is a portfolio that which showcases the projects I have completed and my certificates and accomplishments.
 
 
 <p align="left">
